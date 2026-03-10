@@ -1,0 +1,19 @@
+{
+  "welcome": "TwinChatへようこそ",
+  "login": "ログイン",
+  "signup": "サインアップ",
+  "email": "メールアドレス",
+  "password": "パスワード",
+  "forgot_password": "パスワードを忘れましたか？",
+  "send": "送信",
+  "back": "戻る",
+  "save": "保存",
+  "continue": "次へ",
+  "error": "エラーが発生しました",
+  "success": "成功",
+  "chat": "チャット",
+  "profile": "プロフィール",
+  "settings": "設定",
+  "logout": "ログアウト",
+  "home": "ホーム"
+}

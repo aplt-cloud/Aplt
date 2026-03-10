@@ -1,0 +1,19 @@
+{
+  "welcome": "TwinChat में आपका स्वागत है",
+  "login": "लॉगिन",
+  "signup": "साइन अप करें",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "forgot_password": "पासवर्ड भूल गए?",
+  "send": "भेजें",
+  "back": "पीछे",
+  "save": "सहेजें",
+  "continue": "जारी रखें",
+  "error": "एक त्रुटि हुई",
+  "success": "सफलता",
+  "chat": "चैट",
+  "profile": "प्रोफ़ाइल",
+  "settings": "सेटिंग्स",
+  "logout": "लॉग आउट",
+  "home": "होम"
+}

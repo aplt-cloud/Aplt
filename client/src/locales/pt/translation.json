@@ -1,0 +1,19 @@
+{
+  "welcome": "Bem-vindo ao TwinChat",
+  "login": "Entrar",
+  "signup": "Inscrever-se",
+  "email": "E-mail",
+  "password": "Senha",
+  "forgot_password": "Esqueceu sua senha?",
+  "send": "Enviar",
+  "back": "Voltar",
+  "save": "Salvar",
+  "continue": "Continuar",
+  "error": "Ocorreu um erro",
+  "success": "Sucesso",
+  "chat": "Chat",
+  "profile": "Perfil",
+  "settings": "Configurações",
+  "logout": "Sair",
+  "home": "Início"
+}

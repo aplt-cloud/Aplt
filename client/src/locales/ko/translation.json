@@ -1,0 +1,19 @@
+{
+  "welcome": "TwinChat에 오신 것을 환영합니다",
+  "login": "로그인",
+  "signup": "가입하기",
+  "email": "이메일",
+  "password": "비밀번호",
+  "forgot_password": "비밀번호를 잊으셨나요?",
+  "send": "전송",
+  "back": "뒤로",
+  "save": "저장",
+  "continue": "계속",
+  "error": "오류가 발생했습니다",
+  "success": "성공",
+  "chat": "채팅",
+  "profile": "프로필",
+  "settings": "설정",
+  "logout": "로그아웃",
+  "home": "홈"
+}
